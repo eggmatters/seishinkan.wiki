@@ -11,7 +11,7 @@ On your local machine, go to where you want to put the repo (in the terminal). Y
 * `$` indicates your prompt. Also, this means you are logged in as yourself. 
 * `#` indicates super user prompt.
 * `<content>` indicates a value you supply
-* `\\` at the end of a command means the command is continued on the next line (if copy pasting, you don't have to omit this. It is a valid bash operator)
+* `/` at the end of a command means the command is continued on the next line (if copy pasting, you don't have to omit this. It is a valid bash operator)
 * `#` is a shell comment, and are provided as descriptors. If copy pasted, shell will ignore them.
 * `mysql >` MySQL prompt
 
