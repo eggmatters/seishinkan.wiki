@@ -114,9 +114,9 @@ That's it!
 For _any_ composer library, it installs packages in an additional folder on your project called `vendor`. We just have the one. We may install more later. Also, if the PMF installs other packages of it's own, it would include them here as dependencies.
 
 ### Install database
-Even though seishinkan is presently a static site, it won't stay that way. When you install the PMF, it is going to automatically try to find a DB connection and probably throw a fit when it doesn't find one. Luckily, we can tell it specifics about what to connecto to and how to do it. To do that, let's just set up a default MySQL database for it. 
+Even though seishinkan is presently a static site, it won't stay that way. When you install the PMF, it is going to automatically try to find a DB connection and probably throw a fit when it doesn't find one. Luckily, we can tell it specifics about what to connect to and how to do it. To do that, let's just set up a default MySQL database for it. 
 
-Log into MySQL, either via command line, or GUI client (MySQL workbench) and create a scema and user:
+Log into MySQL, either via command line, or GUI client (MySQL workbench) and create a schema and user:
 ```mysql
 CREATE DATABASE `<whatever>`; // could be seishinkan, karate or anything. this is only so PMF will work.
 CREATE USER '<db username>'@'localhost' \
@@ -175,7 +175,7 @@ Make sure the IP isn't specified elsewhere in the hosts file. If so, you can cha
 Copy and add the following to `/etc/apache2/sites-available/seishinkan.conf`
 ```
 <VirtualHost 127.0.1.1:80>
-	ServerName sheishinkan
+	ServerName seishinkan
 
 	ServerAdmin webmaster@localhost
 
