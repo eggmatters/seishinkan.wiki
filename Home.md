@@ -26,7 +26,7 @@ You would run:
 $ sudo apachectl restart
 (most sudo commands will be provided as is though.)
 
-$ wget https://mylongdoman.longdomains.com/super-long-path-to-resource?path= \
+$ wget https://mylongdoman.longdomains.com/super-long-path-to-resource?path= /
 continued-on-next-line
 ```
 
