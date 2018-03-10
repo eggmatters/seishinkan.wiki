@@ -18,6 +18,7 @@ Examples:
 ```bash
 $ cd <your home directory> seishinkan
 You would run: $ cd /home/eggmatters/seishinkan (your home directory.)
+```
 
 # service apachectl restart
 You would run:
