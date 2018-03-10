@@ -175,7 +175,7 @@ Make sure the IP isn't specified elsewhere in the hosts file. If so, you can cha
 Copy and add the following to `/etc/apache2/sites-available/seishinkan.conf`
 ```
 <VirtualHost 127.0.1.1:80>
-	ServerName pmf
+	ServerName sheishinkan
 
 	ServerAdmin webmaster@localhost
 
@@ -196,7 +196,24 @@ Copy and add the following to `/etc/apache2/sites-available/seishinkan.conf`
 	ErrorLog ${APACHE_LOG_DIR}/error.log
 	CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
-``
+```
+Next, ensure that you have `mod rewrite` enabled:
+```
+$ sudo a2enmod rewrite
+```
+Then add the site to Apache:
+```
+$ sudo a2ensite seishinkan.conf
+## Restart apache:
+$ sudo apach2ctl restart
+```
+You should now be able to navigate to:
+
+http://development.karateonmain.com
+
+in your browser.
+
+Congratulations!
 
 
 
